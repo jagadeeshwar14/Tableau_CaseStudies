@@ -1,5 +1,5 @@
 # Tableau Case Studies Assignment
-Submitted by: [Your Name]
+Submitted by: [Annam Jagadeeshwar]
 
 ## 1. Titanic Case Study
 - Passenger survival analysis
